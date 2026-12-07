@@ -1,0 +1,18 @@
+{
+  "model": "ResNet50",
+  "epochs": 44,
+  "best_epoch": 12,
+  "best_val_accuracy": 0.9387500286102296,
+  "feature_dimension": 2048,
+  "feature_layer": "avg_pool",
+  "backbone_parameters": 23587712,
+  "trainable_backbone_parameters": 0,
+  "frozen_sha256_before": "0bc980a428a36f420900bb40cf356286902c7c909755c5deef65ccacf39cf9fb",
+  "frozen_sha256_after": "0bc980a428a36f420900bb40cf356286902c7c909755c5deef65ccacf39cf9fb",
+  "augmented_views": 2,
+  "head_parameters": 22535,
+  "manifest_sha256": "b06e8c8416de8c68ade1ef8bdf94b51549feff54a06691a88ece9e26f79441ac",
+  "tensorflow": "2.18.1",
+  "keras": "3.8.0",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+}

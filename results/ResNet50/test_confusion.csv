@@ -1,0 +1,8 @@
+,buildings,desert,forest,glacier,mountain,sea,street
+buildings,406,0,1,1,0,1,28
+desert,0,392,1,0,1,5,1
+forest,0,1,472,0,1,0,0
+glacier,2,7,1,469,53,19,2
+mountain,0,4,1,73,431,14,2
+sea,2,4,0,0,2,502,0
+street,28,2,0,0,1,1,469

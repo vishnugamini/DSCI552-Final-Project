@@ -1,0 +1,18 @@
+{
+  "model": "EfficientNetB0",
+  "epochs": 39,
+  "best_epoch": 5,
+  "best_val_accuracy": 0.935937523841858,
+  "feature_dimension": 1280,
+  "feature_layer": "top_dropout",
+  "backbone_parameters": 4049571,
+  "trainable_backbone_parameters": 0,
+  "frozen_sha256_before": "6bca49285a06012476cad39d9087d98347c98456d2bca947f29b94eeccaf766b",
+  "frozen_sha256_after": "6bca49285a06012476cad39d9087d98347c98456d2bca947f29b94eeccaf766b",
+  "augmented_views": 2,
+  "head_parameters": 14087,
+  "manifest_sha256": "b06e8c8416de8c68ade1ef8bdf94b51549feff54a06691a88ece9e26f79441ac",
+  "tensorflow": "2.18.1",
+  "keras": "3.8.0",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+}

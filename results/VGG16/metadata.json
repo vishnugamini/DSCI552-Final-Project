@@ -1,0 +1,18 @@
+{
+  "model": "VGG16",
+  "epochs": 32,
+  "best_epoch": 12,
+  "best_val_accuracy": 0.9190624952316284,
+  "feature_dimension": 4096,
+  "feature_layer": "fc2",
+  "backbone_parameters": 134260544,
+  "trainable_backbone_parameters": 0,
+  "frozen_sha256_before": "fc679686e78bcb029014281eab07f26aac973642620e97132c8640e8bec20022",
+  "frozen_sha256_after": "fc679686e78bcb029014281eab07f26aac973642620e97132c8640e8bec20022",
+  "augmented_views": 2,
+  "head_parameters": 45063,
+  "manifest_sha256": "b06e8c8416de8c68ade1ef8bdf94b51549feff54a06691a88ece9e26f79441ac",
+  "tensorflow": "2.18.1",
+  "keras": "3.8.0",
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]"
+}
