@@ -11,7 +11,7 @@ python -m pip install -r requirements.txt
 jupyter notebook notebook/Gamini_Vishnu_Final_Project.ipynb
 ```
 
-Run all cells to verify the data and reproduce the saved result tables and plots. Set `RETRAIN = True` to rerun training. The first training run downloads ImageNet weights and extracts features; later runs reuse the local `.cache/` folder.
+Set `DATA_DIR` in the first code cell to the folder containing `seg_train/` and `seg_test/`. The default uses the included data. Run all cells to verify the data and reproduce the saved result tables and plots. Set `RETRAIN = True` to rerun training. The first training run downloads ImageNet weights and extracts features; later runs reuse the local `.cache/` folder.
 
 - `notebook/`: executed notebook with all implementation code.
 - `data/seg_train/`, `data/seg_test/`: supplied images in class folders.
